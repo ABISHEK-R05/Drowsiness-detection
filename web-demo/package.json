@@ -1,0 +1,1 @@
+{"name":"drowsiness-detection-web","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node --test"},"dependencies":{"@techstark/opencv-js":"4.10.0-release.1"}}
